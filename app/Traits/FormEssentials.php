@@ -1,4 +1,5 @@
 <?php
+
 namespace App\Traits;
 
 use App\Models\FinancialYear;
@@ -549,6 +550,89 @@ trait FormEssentials
                 'Date Recorded'          => 'Required, Date (dd-mm-yyyy)',
             ],
         ],
+
+        'Trade Programme Activity' => [
+            'Staff Trained On Potato Seed Multiplication' => [
+                'District' => 'Required',
+                'EPA' => 'Required',
+                'Name' => 'Required, Text',
+                'Gender' => 'Required, Choose one option',
+                'Disability' => 'Required, Choose one option',
+                'Age Below 35' => 'Required, Number',
+                'Age Above 35' => 'Required, Number',
+                'Contact' => 'Required, Text',
+                'Organisation' => 'Required, Text',
+                'Designation' => 'Required, Text',
+                'Year of Activity' =>'Required, Date (dd-mm-yyyy)',
+
+            ],
+            'Seed Entity Growers' => [
+                'District' => 'Required',
+                'EPA' => 'Required',
+                'Name of seed grower' => 'Required, Text',
+                'Gender' => 'Required, Choose one option',
+                'Disability' => 'Required, Choose one option',
+                'Age Below 35' => 'Required, Number',
+                'Age Above 35' => 'Required, Number',
+                'Contact' => 'Required, Text',
+                'Organisation' => 'Required, Text',
+                'Designation' => 'Required, Text',
+'Year of Activity' =>'Required, Date (dd-mm-yyyy)',
+            ],
+
+
+            'Rainfed Potato Variety Demonstration' => [
+                'District' => 'Required',
+                'EPA' => 'Required',
+                'Section' => 'Required, Text',
+                'TA' => 'Required, Text',
+                'Village' => 'Required, Text',
+                'Name of AEDO' => 'Required, Text',
+                'Contact of AEDO' => 'Required, Text',
+                'Name of farmer' => 'Required, Text',
+                'Gender' => 'Required, Choose one option',
+                'Age Below 35' => 'Required, Choose one option',
+                'Age Above 35' => 'Required, Choose one option',
+                'Disability' => 'Required, Choose one option',
+                'Contact' => 'Required, Text',
+                'Organisation or Group' => 'Required, Text',
+                'Year of Activity' =>'Required, Date (dd-mm-yyyy)',
+            ],
+            'Rainfed Seed  multiplication farmers' => [
+                'District' => 'Required',
+                'EPA' => 'Required',
+                'Section' => 'Required, Text',
+                'TA' => 'Required, Text',
+                'Village' => 'Required, Text',
+                'Name of AEDO' => 'Required, Text',
+                'Contact of AEDO' => 'Required, Text',
+                'Name of farmer' => 'Required, Text',
+                'Gender' => 'Required, Choose one option',
+                'Age Below 35' => 'Required, Choose one option',
+                'Age Above 35' => 'Required, Choose one option',
+                'Disability' => 'Required, Choose one option',
+                'Contact' => 'Required, Text',
+                'Organisation or Group' => 'Required, Text',
+                'Year of Activity' =>'Required, Date (dd-mm-yyyy)',
+            ],
+            'Irrigated seed multiplication' => [
+                'District' => 'Required',
+                'EPA' => 'Required',
+                'Section' => 'Required, Text',
+                'TA' => 'Required, Text',
+                'Village' => 'Required, Text',
+                'Name of AEDO' => 'Required, Text',
+                'Contact of AEDO' => 'Required, Text',
+                'Name of farmer' => 'Required, Text',
+                'Gender' => 'Required, Choose one option',
+                'Age Below 35' => 'Required, Choose one option',
+                'Age Above 35' => 'Required, Choose one option',
+                'Disability' => 'Required, Choose one option',
+                'Contact' => 'Required, Text',
+                'Organisation or Group' => 'Required, Text',
+                'Year of Activity' =>'Required, Date (dd-mm-yyyy)',
+            ]
+        ]
     ];
 
     protected function AggregatedReportColumns(): array
@@ -573,5 +657,4 @@ trait FormEssentials
                 ->toArray(),
         ];
     }
-
 }
