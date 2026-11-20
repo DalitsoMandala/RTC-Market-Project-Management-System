@@ -10,21 +10,21 @@ return new class extends Migration
     {
         Schema::create('irrigated_seed_multiplications', function (Blueprint $table) {
             $table->id();
-            $table->string('district');
-            $table->string('epa');
-            $table->string('section');
-            $table->string('ta');
-            $table->string('village');
-            $table->string('name_of_aedo');
-            $table->string('contact_of_aedo');
-            $table->string('name_of_farmer');
-            $table->string('gender');
-            $table->string('age_below_35');
-            $table->string('age_above_35');
-            $table->string('disability');
-            $table->string('contact');
-            $table->string('organisation_or_group');
-            $table->date('year_of_activity');
+            $table->string('district')->nullable();
+            $table->string('epa')->nullable();
+            $table->string('section')->nullable();
+            $table->string('ta')->nullable();
+            $table->string('village')->nullable();
+            $table->string('name_of_aedo')->nullable();
+            $table->string('contact_of_aedo')->nullable();
+            $table->string('name_of_farmer')->nullable();
+            $table->string('gender')->nullable();
+            $table->string('age_below_35')->nullable();
+            $table->string('age_above_35')->nullable();
+            $table->string('disability')->nullable();
+            $table->string('contact')->nullable();
+            $table->string('organisation_or_group')->nullable();
+            $table->date('year_of_activity')->nullable();
             $table->timestamps();
         });
     }

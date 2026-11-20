@@ -563,7 +563,7 @@ trait FormEssentials
                 'Contact' => 'Required, Text',
                 'Organisation' => 'Required, Text',
                 'Designation' => 'Required, Text',
-                'Year of Activity' =>'Required, Date (dd-mm-yyyy)',
+                'Year of Activity' => 'Required, Date (dd-mm-yyyy)',
 
             ],
             'Seed Entity Growers' => [
@@ -577,11 +577,11 @@ trait FormEssentials
                 'Contact' => 'Required, Text',
                 'Organisation' => 'Required, Text',
                 'Designation' => 'Required, Text',
-'Year of Activity' =>'Required, Date (dd-mm-yyyy)',
+                'Year of Activity' => 'Required, Date (dd-mm-yyyy)',
             ],
 
 
-            'Rainfed Potato Variety Demonstration' => [
+            'Rainfed Potato Variety Demonstrations' => [
                 'District' => 'Required',
                 'EPA' => 'Required',
                 'Section' => 'Required, Text',
@@ -596,9 +596,9 @@ trait FormEssentials
                 'Disability' => 'Required, Choose one option',
                 'Contact' => 'Required, Text',
                 'Organisation or Group' => 'Required, Text',
-                'Year of Activity' =>'Required, Date (dd-mm-yyyy)',
+                'Year of Activity' => 'Required, Date (dd-mm-yyyy)',
             ],
-            'Rainfed Seed  multiplication farmers' => [
+            'Rainfed Seed Multiplication Farmers' => [
                 'District' => 'Required',
                 'EPA' => 'Required',
                 'Section' => 'Required, Text',
@@ -613,9 +613,9 @@ trait FormEssentials
                 'Disability' => 'Required, Choose one option',
                 'Contact' => 'Required, Text',
                 'Organisation or Group' => 'Required, Text',
-                'Year of Activity' =>'Required, Date (dd-mm-yyyy)',
+                'Year of Activity' => 'Required, Date (dd-mm-yyyy)',
             ],
-            'Irrigated seed multiplication' => [
+            'Irrigated Seed Multiplication' => [
                 'District' => 'Required',
                 'EPA' => 'Required',
                 'Section' => 'Required, Text',
@@ -630,7 +630,7 @@ trait FormEssentials
                 'Disability' => 'Required, Choose one option',
                 'Contact' => 'Required, Text',
                 'Organisation or Group' => 'Required, Text',
-                'Year of Activity' =>'Required, Date (dd-mm-yyyy)',
+                'Year of Activity' => 'Required, Date (dd-mm-yyyy)',
             ]
         ]
     ];

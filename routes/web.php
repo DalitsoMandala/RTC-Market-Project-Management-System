@@ -149,6 +149,8 @@ if (! function_exists('registerFormRoutes')) {
     }
 }
 // Profile route
+//Independent Routes
+Route::get('/trade-activity/dashboard', \App\Livewire\Internal\Cip\TradeActivity\Dashboard::class)->name('admin-trade-activity-dashboard');
 
 // Admin routes
 Route::middleware([
@@ -195,6 +197,9 @@ Route::middleware([
         ->name('admin-profile');
 
     Route::get('/aggregated-reports', \App\Livewire\Admin\Operations\AggregatedReportsPage::class)->name('admin-aggregated-reports');
+Route::get('/trade-activity/dashboard', \App\Livewire\Internal\Cip\TradeActivity\Dashboard::class)->name('admin-trade-activity-dashboard');
+Route::get('/trade-activity/upload', \App\Livewire\Internal\Cip\TradeActivity\Upload::class)->name('admin-trade-activity-upload');
+
     // Form routes
     registerFormRoutes('/forms/{project}', 'admin');
 });
@@ -240,6 +245,8 @@ Route::middleware([
     Route::get('/profile', \App\Livewire\Profile\Details::class)
         ->middleware(['auth'])
         ->name('monitor-profile');
+    Route::get('/trade-activity/dashboard', \App\Livewire\Internal\Cip\TradeActivity\Dashboard::class)->name('monitor-trade-activity-dashboard');
+    Route::get('/trade-activity/upload', \App\Livewire\Internal\Cip\TradeActivity\Upload::class)->name('monitor-trade-activity-upload');
     // Form routes
     registerFormRoutes('/forms/{project}', 'monitor');
 });
@@ -274,6 +281,8 @@ Route::middleware([
     Route::get('/profile', \App\Livewire\Profile\Details::class)
         ->middleware(['auth'])
         ->name('manager-profile');
+    Route::get('/trade-activity/dashboard', \App\Livewire\Internal\Cip\TradeActivity\Dashboard::class)->name('manager-trade-activity-dashboard');
+    Route::get('/trade-activity/upload', \App\Livewire\Internal\Cip\TradeActivity\Upload::class)->name('manager-trade-activity-upload');
     registerFormRoutes('/forms/{project}', 'manager');
 });
 
@@ -306,7 +315,8 @@ Route::middleware([
     Route::get('/profile', \App\Livewire\Profile\Details::class)
         ->middleware(['auth'])
         ->name('staff-profile');
-
+    Route::get('/trade-activity/dashboard', \App\Livewire\Internal\Cip\TradeActivity\Dashboard::class)->name('staff-trade-activity-dashboard');
+    Route::get('/trade-activity/upload', \App\Livewire\Internal\Cip\TradeActivity\Upload::class)->name('staff-trade-activity-upload');
     registerFormRoutes('/forms/{project}', 'staff');
 });
 
@@ -331,6 +341,7 @@ Route::middleware([
     Route::get('/profile', \App\Livewire\Profile\Details::class)
         ->middleware(['auth'])
         ->name('project-manager-profile');
+    Route::get('/trade-activity/dashboard', \App\Livewire\Internal\Cip\TradeActivity\Dashboard::class)->name('project-manager-trade-activity-dashboard');
     registerFormRoutes('/forms/{project}', 'project-manager');
 });
 // External routes

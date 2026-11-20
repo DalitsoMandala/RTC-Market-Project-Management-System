@@ -3,6 +3,7 @@ namespace App\Imports\RtcConsumption;
 
 use App\Models\JobProgress;
 use App\Models\RtcConsumption;
+use App\Models\User;
 use App\Traits\excelDateFormat;
 use Illuminate\Support\Facades\Log;
 use Maatwebsite\Excel\Concerns\Importable;
@@ -32,6 +33,12 @@ class RtcConsumptionImport implements ToModel, WithHeadingRow, WithValidation, S
 
     public function model(array $row)
     {
+
+        $user   = User::find($this->data['user_id']);
+        $status = 'pending';
+        if ($user->hasAnyRole('manager') || $user->hasAnyRole('admin')) {
+            $status = 'approved';
+        }
         // Create SchoolRtcConsumption record
         $schoolRecord = RtcConsumption::create([
             'epa'                       => $row['EPA'],
@@ -53,7 +60,7 @@ class RtcConsumptionImport implements ToModel, WithHeadingRow, WithValidation, S
             'submission_period_new_id'  => $this->data['submission_period_new_id'],
             'financial_year_id'         => $this->data['financial_year_id'],
             'reporting_period_month_id' => $this->data['reporting_period_month_id'],
-            'status'                    => 'approved',
+            'status'                    => $status,
         ]);
         // Update JobProgress tracking
         $jobProgress = JobProgress::where('cache_key', $this->cacheKey)->first();

@@ -1,0 +1,34 @@
+<?php
+
+namespace App\Exports\TradeActivity;
+
+use Maatwebsite\Excel\Concerns\FromCollection;
+use App\Exports\AbstractFormExport;
+use App\Helpers\DistrictObject;
+use Illuminate\Support\Collection;
+
+class IrrigatedSeedExport extends AbstractFormExport
+{
+    protected function getFormName(): string
+    {
+        return 'Irrigated Seed Multiplication';
+    }
+
+    protected function getSheetName(): string
+    {
+        return 'Irrigated Seed Multiplication';
+    }
+
+    protected function getDropdownValidations(): array
+    {
+        return [
+
+        ];
+    }
+
+    protected function queryData(): Collection
+    {
+        // Return actual data collection when $this->template is false
+        return collect([]);
+    }
+}

@@ -55,6 +55,10 @@ return [
                         ['label' => 'Manage Data',           'route' => 'admin-gross-margin-manage-data'],
                         ['label' => 'Gross Data Submission', 'route' => 'admin-gross-margin-add-data'],
                     ]],
+                    ['label' => 'Trade Programme Activity', 'children' =>[
+                        ['label' => 'Manage Data', 'route' => 'admin-trade-activity-upload'],
+
+                    ]]
                 ],
             ],
             ['label' => 'Settings', 'route' => 'admin-setup', 'icon' => 'bx-cog'],
@@ -178,26 +182,31 @@ return [
             ['route' => 'admin-dashboard',   'label' => 'Project Report', 'icon' => 'bx-file'],
             ['route' => 'admin-dashboard-2', 'label' => 'Market Data',    'icon' => 'bx-bar-chart'],
             ['route' => 'admin-dashboard-3', 'label' => 'Gross Margins',  'icon' => 'bx-trending-up'],
+            ['route' => 'admin-trade-activity-dashboard', 'label' => 'Trade Activity', 'icon' => 'bx-bar-chart'],
         ],
         'monitor' => [
             ['route' => 'monitor-dashboard',   'label' => 'Project Report', 'icon' => 'bx-file'],
             ['route' => 'monitor-dashboard-2', 'label' => 'Market Data',    'icon' => 'bx-bar-chart'],
             ['route' => 'monitor-dashboard-3', 'label' => 'Gross Margins',  'icon' => 'bx-trending-up'],
+            ['route' => 'monitor-trade-activity-dashboard', 'label' => 'Trade Activity', 'icon' => 'bx-bar-chart'],
         ],
         'manager' => [
             ['route' => 'cip-dashboard',   'label' => 'Project Report', 'icon' => 'bx-file'],
             ['route' => 'cip-dashboard-2', 'label' => 'Market Data',    'icon' => 'bx-bar-chart'],
             ['route' => 'cip-dashboard-3', 'label' => 'Gross Margins',  'icon' => 'bx-trending-up'],
+            ['route' => 'manager-trade-activity-dashboard', 'label' => 'Trade Activity', 'icon' => 'bx-bar-chart'],
         ],
         'staff' => [
             ['route' => 'cip-staff-dashboard',   'label' => 'Project Report', 'icon' => 'bx-file'],
             ['route' => 'cip-staff-dashboard-2', 'label' => 'Market Data',    'icon' => 'bx-bar-chart'],
             ['route' => 'cip-staff-dashboard-3', 'label' => 'Gross Margins',  'icon' => 'bx-trending-up'],
+            ['route' => 'staff-trade-activity-dashboard', 'label' => 'Trade Activity', 'icon' => 'bx-bar-chart'],
         ],
         'project-manager' => [
             ['route' => 'project-manager-dashboard',   'label' => 'Project Report', 'icon' => 'bx-file'],
             ['route' => 'project-manager-dashboard-2', 'label' => 'Market Data',    'icon' => 'bx-bar-chart'],
             ['route' => 'project-manager-dashboard-3', 'label' => 'Gross Margins',  'icon' => 'bx-trending-up'],
+            ['route' => 'project-manager-trade-activity-dashboard', 'label' => 'Trade Activity', 'icon' => 'bx-bar-chart'],
         ],
         'enumerator' => [
             ['route' => 'enumerator-dashboard', 'label' => 'Project Report', 'icon' => 'bx-file'],
